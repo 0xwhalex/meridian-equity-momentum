@@ -46,7 +46,7 @@ TAKE_PROFIT_EQUITY = 100200.0
 STOP_EQUITY = 99680.0
 START_AT = "2026-12-22T14:35:00Z"   # 5 min after NYSE open
 FLATTEN_AT = "2026-12-22T20:30:00Z"  # 30 min before NYSE close
-POLL_SEC = 45
+POLL_SEC = 30  # tighter poll: one NYSE session carries the whole race
 
 
 def log(msg: str) -> None:
